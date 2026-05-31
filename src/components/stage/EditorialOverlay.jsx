@@ -36,7 +36,7 @@ function GuidePanel({ chapter, children, className = '' }) {
       <p className="chapter-eyebrow">{chapter.eyebrow}</p>
       {children || (
         <>
-          <h2>{chapter.title}</h2>
+          <h2 data-split-title>{chapter.title}</h2>
           <p className="chapter-body">{chapter.body}</p>
           <p className="chapter-meta">{chapter.meta}</p>
         </>
@@ -91,7 +91,7 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
             </div>
             <div>
               <p className="hero-kicker">{hero.kicker}</p>
-              <h1>{hero.title}</h1>
+              <h1 data-split-title>{hero.title}</h1>
             </div>
           </div>
           <p className="chapter-body">{hero.body}</p>
@@ -106,6 +106,7 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
       {projectChapters.map((chapter, index) => {
         const project = chapter.project;
         const visual = project.visual;
+        const palette = visual.palette;
         const guideSide = visual.side === 'left' ? 'guide-left' : 'guide-right';
         const isActive = activeIndex === index + 2;
 
@@ -115,7 +116,12 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
             className={`stage-chapter gallery-section ${guideSide} ${isActive ? 'is-active' : ''}`}
             key={chapter.id}
             style={{
-              '--accent': visual.accent,
+              '--accent': palette.primary,
+              '--chapter-bg': palette.bg,
+              '--chapter-ink': palette.ink,
+              '--chapter-secondary': palette.secondary,
+              '--chapter-tertiary': palette.tertiary,
+              '--chapter-glow': palette.glow,
               '--art-aspect': visual.imageAspect,
               '--art-max': visual.artMax,
             }}
@@ -125,7 +131,7 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
             </div>
             <GuidePanel chapter={chapter} className="project-guide">
               <div className="project-index">0{project.id}</div>
-              <h2>{chapter.title}</h2>
+              <h2 data-split-title>{chapter.title}</h2>
               <p className="chapter-body">{chapter.body}</p>
               <p className="chapter-meta">{chapter.meta}</p>
               <ProjectActions project={project} />
@@ -136,7 +142,7 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
 
       <section id={skills.id} className={`stage-chapter utility-chapter ${activeIndex === chapters.length - 2 ? 'is-active' : ''}`}>
         <GuidePanel chapter={skills} className="skills-guide">
-          <h2>{skills.title}</h2>
+          <h2 data-split-title>{skills.title}</h2>
           <p className="chapter-body">{skills.body}</p>
           <p className="chapter-meta">{skills.meta}</p>
           <SkillRail profile={profile} />
@@ -145,7 +151,7 @@ const EditorialOverlay = forwardRef(function EditorialOverlay({ artRefs, chapter
 
       <section id={contact.id} className={`stage-chapter contact-chapter ${activeIndex === chapters.length - 1 ? 'is-active' : ''}`}>
         <GuidePanel chapter={contact} className="contact-guide">
-          <h2>{contact.title}</h2>
+          <h2 data-split-title>{contact.title}</h2>
           <p className="chapter-body">{contact.body}</p>
           <p className="chapter-meta">{contact.meta}</p>
           <div className="contact-actions">

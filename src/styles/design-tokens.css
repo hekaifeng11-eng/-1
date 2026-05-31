@@ -1,66 +1,28 @@
-/* === Personal Portfolio — Design Tokens === */
-/* Derived from Shopify Editions Winter '26, adapted for personal site */
+/* === Dopamine Candy Gallery Tokens === */
 
 @theme {
-  /* ---- Colors ---- */
-  --color-dark:          #080807;
-  --color-light:         #F3EEE5;
-  --color-white:         #FFFFFF;
-  --color-black:         #000000;
-  --color-muted-light:   #706B61;
-  --color-muted-dark:    #A9A196;
-  --color-card-text:     #11100D;
-  --color-card-border:   #CFC6BA;
-  --color-accent:        #D65A2A;
-  --color-accent-alt:    #A83B1B;
-  --color-disabled-text: #8C8C8C;
-  --color-disabled-bg:   #ECECEC;
+  --color-gallery-cream: #fff6df;
+  --color-gallery-paper: #fffdf3;
+  --color-gallery-ink: #19131f;
+  --color-gallery-muted: #746579;
+  --color-candy-pink: #ff4fa3;
+  --color-candy-blue: #00b7ff;
+  --color-candy-yellow: #ffe24a;
+  --color-candy-lime: #7cff61;
+  --color-candy-violet: #9b5cff;
+  --color-candy-orange: #ff7a33;
 
-  /* ---- Typography ---- */
-  --font-sans:     'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-display:  'DM Sans', Helvetica, Arial, sans-serif;
-  --font-accent:   'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-mono:     'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'DM Sans', Helvetica, Arial, sans-serif;
+  --font-accent: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
-  /* ---- Type Scale ---- */
-  --text-xs:    .75rem;
-  --text-sm:    .875rem;
-  --text-base:  1rem;
-  --text-label: .875rem;
-  --text-h2:    2rem;
-  --text-h3:    3rem;
-
-  /* ---- Spacing ---- */
-  --spacing-unit:       .25rem;
-  --spacing-grid-gap:   clamp(12px, 1vw, 16px);
-  --spacing-grid-row:   3rem;
-  --spacing-section-py: 6.25rem;
-
-  /* ---- Layout ---- */
-  --nav-height:         3.125rem;
-  --nav-sticky-top:     5rem;
-  --grid-columns:       8;
-  --content-max-width:  75rem;
-
-  /* ---- Radius ---- */
-  --radius-sm:  .25rem;
-  --radius-md:  .5rem;
-  --radius-lg:  .75rem;
+  --radius-sm: .25rem;
+  --radius-md: .5rem;
   --radius-pill: 9999px;
 
-  /* ---- Shadows ---- */
-  --shadow-card: 3px 6px 12px rgba(0, 0, 0, 0.13);
-
-  /* ---- Easing ---- */
-  --ease-default:   cubic-bezier(0.4, 0, 0.2, 1);
-  --ease-out:       cubic-bezier(0, 0, 0.2, 1);
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
   --ease-overshoot: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --ease-stagger:   cubic-bezier(0.41, 0.19, 0.13, 0.95);
-  --ease-line-draw: cubic-bezier(0.34, 0.22, 0.47, 0.84);
-
-  /* ---- Durations ---- */
-  --duration-fast:    .15s;
-  --duration-base:    .3s;
-  --duration-slow:    .6s;
-  --duration-reveal:  1s;
+  --ease-gallery: cubic-bezier(0.41, 0.19, 0.13, 0.95);
 }
